@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/lastplayed",
-    "timestamp": 1795132913,
+    "timestamp": 1796077574,
     "files": {
         "Scripts/lastplayed.sh": {
-            "hash": "fb243448ef67cd64299f44ec67f81656",
-            "size": 2677076,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261120-1/lastplayed.sh",
+            "hash": "a17bb2c5c2640f4c88d2797de670245a",
+            "size": 2677476,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/lastplayed.sh",
             "reboot": false,
             "tags": [
                 "lastplayed"
