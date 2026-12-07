@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/playlog",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/playlog.sh": {
-            "hash": "b48a919ab1a3a6c5cd7feff0cab6d165",
-            "size": 4274416,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/playlog.sh",
+            "hash": "ab7674b741d5e21bf0b7b4414cc86784",
+            "size": 4274548,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/playlog.sh",
             "reboot": false,
             "tags": [
                 "playlog"

@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/bgm",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/bgm.sh": {
-            "hash": "e8e1abb0133167b30632d27c8bd754a9",
+            "hash": "b921f34453cc10f89afe6483e49fb423",
             "size": 2988588,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/bgm.sh",
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/bgm.sh",
             "reboot": false,
             "tags": [
                 "bgm"

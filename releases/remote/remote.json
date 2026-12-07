@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/remote",
-    "timestamp": 1796077575,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/remote.sh": {
-            "hash": "e7107056a697e3d8b6e6556d99ca77e2",
-            "size": 7210260,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/remote.sh",
+            "hash": "c94b8e4b411f7b5124e29f4401fbdd88",
+            "size": 7210348,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/remote.sh",
             "reboot": true,
             "tags": [
                 "remote"

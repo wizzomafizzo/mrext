@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/launchsync",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/launchsync.sh": {
-            "hash": "c63ceef47b859dbca2bb0dc7d3a25c98",
-            "size": 3362372,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/launchsync.sh",
+            "hash": "2c7911dde18dc9f1039d94b20d3f4f98",
+            "size": 3362436,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/launchsync.sh",
             "reboot": false,
             "tags": [
                 "launchsync"

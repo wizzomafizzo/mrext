@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/random",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/random.sh": {
-            "hash": "92846963b269c2e96aa3e19af1e7215a",
-            "size": 2240144,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/random.sh",
+            "hash": "88baf5e0396b1ce102cf9f33f34f8456",
+            "size": 2240256,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/random.sh",
             "reboot": false,
             "tags": [
                 "random"

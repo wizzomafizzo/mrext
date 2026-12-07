@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/favorites",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/favorites.sh": {
-            "hash": "2cc1598a83e8398506592966ac9722b5",
-            "size": 2711880,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/favorites.sh",
+            "hash": "d5167eeec1bb759a3b541828bc57b09b",
+            "size": 2712024,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/favorites.sh",
             "reboot": false,
             "tags": [
                 "favorites"

@@ -1,83 +1,83 @@
 {
     "db_id": "mrext/all",
-    "timestamp": 1796077575,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/bgm.sh": {
-            "hash": "e8e1abb0133167b30632d27c8bd754a9",
+            "hash": "b921f34453cc10f89afe6483e49fb423",
             "size": 2988588,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/bgm.sh",
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/bgm.sh",
             "reboot": false,
             "tags": [
                 "bgm"
             ]
         },
         "Scripts/favorites.sh": {
-            "hash": "2cc1598a83e8398506592966ac9722b5",
-            "size": 2711880,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/favorites.sh",
+            "hash": "d5167eeec1bb759a3b541828bc57b09b",
+            "size": 2712024,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/favorites.sh",
             "reboot": false,
             "tags": [
                 "favorites"
             ]
         },
         "Scripts/gamesmenu.sh": {
-            "hash": "a883b017459888e9018a40b261e7abe9",
-            "size": 2649716,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/gamesmenu.sh",
+            "hash": "1b4856a136747f17ce26a9e81922205c",
+            "size": 2649828,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/gamesmenu.sh",
             "reboot": false,
             "tags": [
                 "gamesmenu"
             ]
         },
         "Scripts/lastplayed.sh": {
-            "hash": "a17bb2c5c2640f4c88d2797de670245a",
-            "size": 2677476,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/lastplayed.sh",
+            "hash": "7fa450bd5c916e44157f27a5a474fea5",
+            "size": 2677628,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/lastplayed.sh",
             "reboot": false,
             "tags": [
                 "lastplayed"
             ]
         },
         "Scripts/launchsync.sh": {
-            "hash": "c63ceef47b859dbca2bb0dc7d3a25c98",
-            "size": 3362372,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/launchsync.sh",
+            "hash": "2c7911dde18dc9f1039d94b20d3f4f98",
+            "size": 3362436,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/launchsync.sh",
             "reboot": false,
             "tags": [
                 "launchsync"
             ]
         },
         "Scripts/playlog.sh": {
-            "hash": "b48a919ab1a3a6c5cd7feff0cab6d165",
-            "size": 4274416,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/playlog.sh",
+            "hash": "ab7674b741d5e21bf0b7b4414cc86784",
+            "size": 4274548,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/playlog.sh",
             "reboot": false,
             "tags": [
                 "playlog"
             ]
         },
         "Scripts/random.sh": {
-            "hash": "92846963b269c2e96aa3e19af1e7215a",
-            "size": 2240144,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/random.sh",
+            "hash": "88baf5e0396b1ce102cf9f33f34f8456",
+            "size": 2240256,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/random.sh",
             "reboot": false,
             "tags": [
                 "random"
             ]
         },
         "Scripts/remote.sh": {
-            "hash": "e7107056a697e3d8b6e6556d99ca77e2",
-            "size": 7210260,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/remote.sh",
+            "hash": "c94b8e4b411f7b5124e29f4401fbdd88",
+            "size": 7210348,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/remote.sh",
             "reboot": true,
             "tags": [
                 "remote"
             ]
         },
         "Scripts/search.sh": {
-            "hash": "7f1cbec22c461d77cbe087a1f5450c96",
-            "size": 2684144,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/search.sh",
+            "hash": "3079c2b6500ab7295066f7095341b90c",
+            "size": 2684224,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/search.sh",
             "reboot": false,
             "tags": [
                 "search"

@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/gamesmenu",
-    "timestamp": 1796077574,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/gamesmenu.sh": {
-            "hash": "a883b017459888e9018a40b261e7abe9",
-            "size": 2649716,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/gamesmenu.sh",
+            "hash": "1b4856a136747f17ce26a9e81922205c",
+            "size": 2649828,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/gamesmenu.sh",
             "reboot": false,
             "tags": [
                 "gamesmenu"

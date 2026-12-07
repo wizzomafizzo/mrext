@@ -1,11 +1,11 @@
 {
     "db_id": "mrext/search",
-    "timestamp": 1796077575,
+    "timestamp": 1796620019,
     "files": {
         "Scripts/search.sh": {
-            "hash": "7f1cbec22c461d77cbe087a1f5450c96",
-            "size": 2684144,
-            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261201-1/search.sh",
+            "hash": "3079c2b6500ab7295066f7095341b90c",
+            "size": 2684224,
+            "url": "https://github.com/wizzomafizzo/mrext/releases/download/v20261207-1/search.sh",
             "reboot": false,
             "tags": [
                 "search"
