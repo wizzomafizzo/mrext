@@ -67,7 +67,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| CD Image | .cue, .chd, .iso | 1 | s | 1 |
+| CD Image | .cue, .chd, .iso | 1 | s | 4 |
 
 [Back to top](#systems)
 
@@ -117,7 +117,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .rka, .rkr, .gam | 1 | f | 1 |
+| - | .rka, .rkr, .gam | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -198,7 +198,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| Cartridge | .bin | 1 | f | 1 |
+| Cartridge | .bin | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -231,7 +231,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| Cart | .car, .a52, .bin, .rom | 1 | s | 1 |
+| Cart | .car, .a52, .bin, .rom | 1 | f | 1 |
 
 [Back to top](#systems)
 
@@ -266,7 +266,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .lnx | 1 | f | 1 |
+| - | .lnx | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -299,7 +299,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .vhd | 1 | s | 1 |
+| - | .vhd | 1 | s | 0 |
 
 [Back to top](#systems)
 
@@ -348,7 +348,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .bin | 1 | f | 1 |
+| - | .bin | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -370,7 +370,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .cue, .chd | 1 | s | 1 |
+| - | .cue, .chd | 1 | s | 0 |
 
 [Back to top](#systems)
 
@@ -425,7 +425,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .rom, .bin | 1 | f | 1 |
+| - | .rom, .bin | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -436,7 +436,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .col, .bin, .rom | 1 | f | 1 |
+| - | .col, .bin, .rom | 1 | f | 0 |
 | - | .dsk | 1 | s | 0 |
 | - | .ddp | 1 | s | 4 |
 
@@ -541,8 +541,8 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| #8 | .d64, .g64 | 1 | s | 0 |
-| #9 | .d64, .g64 | 1 | s | 1 |
+| #8 | .d64, .g64 | 1 | s | 1 |
+| #9 | .d64, .g64 | 1 | s | 2 |
 | - | .prg, .crt, .ct?, .tap | 1 | f | 1 |
 
 [Back to top](#systems)
@@ -650,7 +650,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .fds | 2 | f | 1 |
+| - | .fds | 2 | f | 0 |
 
 [Back to top](#systems)
 
@@ -673,7 +673,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .tap | 1 | f | 1 |
+| - | .tap | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -695,7 +695,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .bin | 1 | f | 1 |
+| - | .bin | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -772,7 +772,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .gba | 2 | f | 1 |
+| - | .gba | 2 | f | 0 |
 
 [Back to top](#systems)
 
@@ -783,7 +783,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .gba | 2 | f | 1 |
+| - | .gba | 2 | f | 0 |
 
 [Back to top](#systems)
 
@@ -816,7 +816,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .32x | 1 | f | 1 |
+| - | .32x | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -873,7 +873,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| Tape | .cin, .k7 | 1 | f | 1 |
+| Tape | .cin, .k7 | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -884,7 +884,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .jag, .j64, .rom, .bin | 1 | f | 0 |
+| - | .jag, .j64, .rom, .bin | 1 | f | 1 |
 
 [Back to top](#systems)
 
@@ -906,7 +906,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .ace | 1 | f | 1 |
+| - | .ace | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -962,7 +962,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .vhd | 1 | s | 1 |
+| - | .vhd | 1 | s | 0 |
 
 [Back to top](#systems)
 
@@ -974,8 +974,8 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
 | Drive A: | .dsk | 1 | s | 1 |
-| SLOT A | .rom | 1 | f | 2 |
-| SLOT B | .rom | 1 | f | 3 |
+| SLOT A | .rom | 1 | f | 3 |
+| SLOT B | .rom | 1 | f | 4 |
 
 [Back to top](#systems)
 
@@ -1036,8 +1036,8 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| Pri Floppy | .dsk | 1 | f | 1 |
-| Sec Floppy | .dsk | 1 | f | 2 |
+| Pri Floppy | .dsk | 1 | s | 2 |
+| Sec Floppy | .dsk | 1 | s | 3 |
 | SCSI-6 | .img, .vhd | 1 | s | 0 |
 | SCSI-5 | .img, .vhd | 1 | s | 1 |
 
@@ -1128,7 +1128,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .img | 1 | s | 1 |
+| - | .img | 1 | s | 0 |
 
 [Back to top](#systems)
 
@@ -1164,7 +1164,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .nes | 2 | f | 1 |
+| - | .nes | 2 | f | 0 |
 
 [Back to top](#systems)
 
@@ -1175,7 +1175,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .nsf | 2 | f | 1 |
+| - | .nsf | 2 | f | 0 |
 
 [Back to top](#systems)
 
@@ -1233,7 +1233,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| ROM | .ngp | 2 | f | 1 |
+| ROM | .ngp | 2 | f | 4 |
 
 [Back to top](#systems)
 
@@ -1244,7 +1244,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| ROM | .ngc | 2 | f | 1 |
+| ROM | .ngc | 2 | f | 4 |
 
 [Back to top](#systems)
 
@@ -1266,7 +1266,8 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .n64, .z64, .v64 | 1 | f | 1 |
+| Cartridge | .n64, .z64, .v64 | 1 | f | 1 |
+| 64DD Disk | .ndd | 1 | f | 3 |
 
 [Back to top](#systems)
 
@@ -1311,7 +1312,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .tap | 1 | f | 1 |
+| - | .tap | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -1335,7 +1336,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .cue, .chd | 1 | s | 2 |
+| - | .cue, .chd, .iso | 1 | s | 0 |
 
 [Back to top](#systems)
 
@@ -1532,7 +1533,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .h7x, .pr7 | 1 | f | 1 |
+| - | .h7x, .pr7 | 1 | f | 0 |
 | - | .img, .dsk | 1 | s | 0 |
 
 [Back to top](#systems)
@@ -1567,7 +1568,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .sfc, .smc, .bin, .bs | 2 | f | 0 |
+| - | .sfc, .smc, .bin, .bs | 2 | f | 1 |
 
 [Back to top](#systems)
 
@@ -1578,7 +1579,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| - | .spc | 2 | f | 1 |
+| - | .spc | 2 | f | 4 |
 
 [Back to top](#systems)
 
@@ -1953,7 +1954,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| ASCII | .txt, .bas, .lod | 1 | f | 1 |
+| ASCII | .txt, .bas, .lod | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -1975,7 +1976,7 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 
 | Label | Files | Delay | Type | Index |
 | --- | --- | --- | --- | --- |
-| Cartridge | .bin | 1 | f | 1 |
+| Cartridge | .bin | 1 | f | 0 |
 
 [Back to top](#systems)
 
@@ -2133,5 +2134,6 @@ Core groups are aliases to multiple systems. They work as system IDs for all con
 | --- | --- | --- | --- | --- |
 | Floppy A: | .img, .ima, .vfd | 1 | s | 0 |
 | IDE 0-0 | .vhd | 1 | s | 2 |
+| IDE 1-0 | .iso, .cue, .chd | 1 | s | 4 |
 
 [Back to top](#systems)

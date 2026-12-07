@@ -770,7 +770,7 @@ func TestCanonicalCatalogCoversLegacyAndNewSystems(t *testing.T) {
 		wantFile string
 	}{
 		{id: "Genesis", filename: "Sonic.md", wantRBF: "_Console/MegaDrive", wantFile: `type="f" index="1"`},
-		{id: "CDI", filename: "Hotel Mario.chd", wantRBF: "_Console/CDi", wantFile: `type="s" index="1"`},
+		{id: "CDI", filename: "Hotel Mario.chd", wantRBF: "_Console/CDi", wantFile: `type="s" index="0"`},
 		{id: "CoCo2", filename: "Mega-Bug.ccc", wantRBF: "_Computer/CoCo2", wantFile: `type="f" index="1"`},
 	}
 	for _, test := range tests {
@@ -874,8 +874,8 @@ func TestRAIgnoresNonmatchingCoreFiles(t *testing.T) {
 
 func TestRAGameFavoritesUseSetNamesAndCatalogSlots(t *testing.T) {
 	for _, tc := range []struct{ id, file, core, setname, slot string }{
-		{"NES", "game.nes", "NES", `<setname same_dir="1">RA_NES</setname>`, `type="f" index="1"`},
-		{"FDS", "game.fds", "NES", `<setname same_dir="1">RA_FDS</setname>`, `type="f" index="1"`},
+		{"NES", "game.nes", "NES", `<setname same_dir="1">RA_NES</setname>`, `type="f" index="0"`},
+		{"FDS", "game.fds", "NES", `<setname same_dir="1">RA_FDS</setname>`, `type="f" index="0"`},
 		{"GameboyColor", "game.gbc", "Gameboy", `<setname same_dir="1">RA_GBC</setname>`, `type="f" index="1"`},
 		{"NeoGeoCD", "game.chd", "NeoGeo", `<setname same_dir="1">RA_NeoGeoCD</setname>`, `type="s" index="1"`},
 		{"Atari2600", "game.a26", "Atari7800", `<setname same_dir="1">RA_Atari7800</setname>`, `type="f" index="1"`},

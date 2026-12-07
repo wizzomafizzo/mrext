@@ -85,7 +85,7 @@ func TestSystemJSONShapeRemainsLegacyCompatible(t *testing.T) {
 		t.Fatal(err)
 	}
 	encoded := string(data)
-	if !strings.Contains(encoded, `"Mgl":{"Delay":1,"Method":"f","Index":0}`) {
+	if !strings.Contains(encoded, `"Mgl":{"Delay":1,"Method":"f","Index":1}`) {
 		t.Fatalf("legacy MGL field names changed: %s", encoded)
 	}
 	if strings.Contains(encoded, `"resetDelay"`) || strings.Contains(encoded, `"extensions"`) {
