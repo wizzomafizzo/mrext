@@ -26,7 +26,7 @@ require (
 )
 
 require (
-	github.com/ZaparooProject/zaparoo-core/mister v0.1.1
+	github.com/ZaparooProject/zaparoo-core/mister v0.1.2
 	github.com/bendahl/uinput v1.6.0
 	github.com/c-seeger/mac-gen-go v0.0.0-20210816124238-465118e656da
 	github.com/fsnotify/fsnotify v1.6.0

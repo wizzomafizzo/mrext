@@ -42,7 +42,7 @@ import (
 const (
 	coreModule        = "github.com/ZaparooProject/zaparoo-core/v2"
 	coreRepository    = "https://github.com/ZaparooProject/zaparoo-core.git"
-	coreRevision      = "cf6e1820870e663a214294945a662f5dcc41a71e"
+	coreRevision      = "ad7317b9b9a185d608e8a545567989251eaafe96"
 	defaultOutput     = "pkg/games/system_metadata.gen.json"
 	coreSourceEnv     = "ZAPAROO_CORE_SOURCE"
 	coreRepositoryEnv = "ZAPAROO_CORE_REPOSITORY"

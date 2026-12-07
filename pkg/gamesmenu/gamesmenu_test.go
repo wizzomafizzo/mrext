@@ -148,7 +148,7 @@ func TestDiscoverKeysRootsCaseAndSelection(t *testing.T) {
 func TestGenerate3DOAndJaguar(t *testing.T) {
 	for _, fixtureCase := range []struct{ folder, extension, slot, reset string }{
 		{"3DO", ".chd", `type="s" index="0"`, ""},
-		{"Jaguar", ".jag", `type="f" index="0"`, `<reset delay="1" hold="1"/>`},
+		{"Jaguar", ".jag", `type="f" index="1"`, `<reset delay="1" hold="1"/>`},
 	} {
 		t.Run(fixtureCase.folder, func(t *testing.T) {
 			m := fixture(t)
